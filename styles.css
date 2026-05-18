@@ -1,0 +1,35 @@
+/* Definimos el ancho máximo del contenedor de la calculadora */
+.calculator-container {
+    width: 320px;
+}
+
+/* Configuramos la cuadrícula (grid) para los botones */
+.button-grid {
+    display: grid;
+    /* Creamos 4 columnas del mismo tamaño */
+    grid-template-columns: repeat(4, 1fr);
+    /* Añadimos un espacio (hueco) entre los botones */
+    gap: 8px;
+}
+
+/* Hacemos que el botón de limpiar ocupe dos columnas */
+.clear-span {
+    grid-column: span 2;
+}
+
+/* Hacemos que el botón del cero ocupe dos columnas */
+.zero-span {
+    grid-column: span 2;
+}
+
+/* Hacemos que el botón de igual ocupe dos filas hacia abajo */
+.equal-span {
+    grid-row: span 2;
+}
+
+/* Mejoramos la fuente del input (pantalla) para que parezca una calculadora digital */
+#display {
+    font-family: monospace;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
